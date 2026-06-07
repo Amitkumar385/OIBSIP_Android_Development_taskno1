@@ -103,9 +103,4 @@ Temperature conversion uses the formula:
 1. Convert input to Celsius using: `celsius = (value + fromOffset) × fromFactor`
 2. Convert Celsius to target unit using: `result = (celsius / toFactor) - toOffset`
 
-## Internship Task Submission
 
-**Developer**: [Your Name]  
-**Institution**: [Your Institution]  
-**Technology Stack**: Flutter (Dart), Material Design 3  
-**Platform**: Android & iOS (Cross-platform)
